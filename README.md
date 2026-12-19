@@ -1,11 +1,12 @@
-# Hi, I'm [Tu Nombre] 👋
+# Hi, I'm Julian 👋
 
 **Fullstack Developer** · 4 years building for the web · I love crafting smooth, animated web experiences backed by solid, type-safe code.
 
 - 🎨 Creative front-end: interactive sites with **GSAP** and **Locomotive Scroll**
 - ⚙️ Fullstack: **React + TypeScript** on the front, **Laravel** and **Drizzle ORM** on the back
+- 🌎 Based in Mexico · Fluent in Spanish & [English level] · Open to remote work
 - 🌱 Currently learning: [ej. Next.js / testing / Three.js]
-- 📫 Reach me: [tu email profesional] · [link a tu portafolio]
+- 📫 Reach me: [tu email profesional]
 
 ## 🛠️ Tech Stack
 
@@ -25,14 +26,3 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [Proyecto 1](link) | [Qué hace en una línea] | React, GSAP, Tailwind |
-| [Proyecto 2](link) | [Qué hace en una línea] | Laravel, PHP |
-| [Proyecto 3](link) | [Qué hace en una línea] | React, TS, Drizzle |
-
-## 💬 Let's connect
-[LinkedIn](link) · [Portfolio](link)
