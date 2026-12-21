@@ -20,6 +20,7 @@
 **Animation**
 ![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
 ![Locomotive Scroll](https://img.shields.io/badge/Locomotive_Scroll-000000?style=for-the-badge)
+![Lenis](https://img.shields.io/badge/Lenis-000000?style=for-the-badge)
 
 **Back-end & Data**
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
